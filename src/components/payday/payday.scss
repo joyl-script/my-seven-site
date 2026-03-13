@@ -1,0 +1,120 @@
+.payday {
+background: linear-gradient(360deg, #e0c340 0%, #dfc23e 3.93%, #e1c441 7.23%, #e3c743 10.23%, #e4c542 13.14%, #e6c744 16.22%, #e7c845 19.83%, #e7c845 19.84%, #e5c643 24.38%, #e6c945 31%, #e3c743 37.19%, #e9ca48 43.33%, #edce49 50.36%, #f0d44c 56.57%, #f4d84f 62.71%, #f6da52 67.12%, #f7db53 73.77%, #f9dd55 79.08%, #f9df56 85.64%, #fae157 93.5%, #f9df56 100%);
+display: flex;
+align-items: center;
+margin-top: 190px;
+padding: 50px;
+
+@media (max-width:1250px) {
+  flex-direction: column;
+  gap: 50px;
+  margin-top: 100px;
+  }
+
+&__img {
+  @media (max-width:1530px) {
+  width: 800px;
+  }
+  @media (max-width:1490px) {
+  width: 700px;
+  }
+  @media (max-width:880px) {
+  width: 600px;
+  }
+  @media (max-width:700px) {
+  display: none;
+  }
+
+}
+
+
+&__container {
+
+  gap: 66px;
+}
+
+&__title {
+font-family: var(--font-family);
+font-weight: 900;
+font-size: 111px;
+line-height: 1.23;
+color: var(--black);
+
+@media (max-width:1600px) {
+  font-size: 90px;
+  }
+@media (max-width:880px) {
+  font-size: 70px;
+  }
+@media (max-width:500px) {
+  font-size: 40px;
+  }
+}
+
+&-yellow {
+position: relative;
+display: inline-block;
+
+
+& span {
+  position: relative;
+}
+
+&::before {
+  content:'';
+    position: absolute;
+    display: block;
+    bottom: 5px;
+    left: -20px;
+    top: 5px;
+    right: -30px;
+    background-color: var(--white);
+    transform: rotate(-2deg);
+
+@media (max-width:370px) {
+  display: none;
+  }
+}
+}
+
+&__desc {
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 36px;
+line-height: 1.45;
+letter-spacing: -0.02em;
+color: #231300;
+margin-top: 33px;
+
+@media (max-width:500px) {
+  font-size: 27px;
+  }
+}
+
+&__data {
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 36px;
+line-height: 1.45;
+letter-spacing: -0.02em;
+color: var(--black);
+margin-top: 40px;
+
+@media (max-width:500px) {
+  font-size: 25px;
+  }
+
+& span {
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 36px;
+line-height: 1.45;
+letter-spacing: 0.02em;
+color: var(--black);
+
+@media (max-width:500px) {
+  font-size: 25px;
+  }
+}
+}
+}

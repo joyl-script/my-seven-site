@@ -1,0 +1,28 @@
+.brand {
+  background-color: var(--yellow);
+  padding: 40px 0;
+
+  &__list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    @media (max-width:1250px) {
+    gap: 30px;
+}
+    @media (max-width:500px) {
+      display: grid;
+    justify-content: center;
+        justify-items: center;
+}
+  }
+
+  &__img {
+    mix-blend-mode: multiply;
+
+    @media (max-width:370px) {
+      width: 120px;
+    }
+  }
+
+}

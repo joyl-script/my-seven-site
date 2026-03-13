@@ -1,0 +1,25 @@
+.arrival {
+margin-top: 69px;
+
+
+&__card {
+  margin-top: 101px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+    @media (max-width:1490px) {
+      justify-content: space-evenly;
+
+  }
+    @media (max-width:500px) {
+      justify-content: space-evenly;
+      margin-top: 50px;
+
+  }
+
+  
+  
+}
+
+
+}

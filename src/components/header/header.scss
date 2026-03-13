@@ -1,0 +1,169 @@
+.header {
+  padding: 46px 0 56px 0;
+
+  @media (max-width:700px) {
+    padding: 30px;
+  }
+
+
+  &__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+      
+  @media (max-width:1080px) {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+  @media (max-width:700px) {
+  justify-content: space-between;
+}
+
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    z-index: 60;
+
+    font-family: var(--font-family);
+    font-weight: 900;
+    font-size: 40px;
+    letter-spacing: 0.03em;
+    color: var(--black);
+
+    @media (max-width:500px) {
+      font-size: 25px;
+    }
+  }
+
+  &__button {
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 24px;
+letter-spacing: -0.03em;
+color: var(--white-2);
+background: var(--black);
+border-radius: 7px;
+padding: 13px 22px;
+
+@media (max-width:360px) {
+    padding: 10px 20px;
+    font-size: 20px;
+}
+  }
+
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 54px;
+
+    @media (max-width:700px) {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    z-index: 50;
+    overflow-Y: auto;
+    background-color: var(--yellow);
+    padding: 30px;
+    margin-top: 40px;
+    }
+      
+
+    @media (max-width:1080px) {
+      justify-content: center;
+    }
+
+      @media (max-width:880px) {
+    flex-direction: column;
+    gap: 20px;
+    position: static;
+}
+
+& ul {
+  display: flex;
+  gap: 65px;
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 22px;
+  letter-spacing: 0.01em;
+  color: var(--black-2);
+
+  @media (max-width:700px) {
+flex-direction: column;
+align-items: center;
+gap: 40px;
+}
+
+@media (max-width:360px) {
+    font-size: 18px;
+}
+}
+}
+
+.burger {
+  display: none;
+position: relative;
+align-items: center;
+justify-content: flex-end;
+width: 30px;
+height: 20px;
+border: none;
+background-color: none;
+z-index: 50;
+
+  @media (max-width:700px) {
+    display: flex;
+  }
+  @media (max-width:500px) {
+    width: 20px;
+    height: 15px;
+  }
+
+  & span {
+    width: 10px;
+    height: 2px;
+    transform: scale(1);
+    background-color: var(--black);
+  }
+
+  &::before, &::after {
+    content: '';
+    position: absolute;
+    height: 2px;
+    width: 100%;
+    background-color: var(--black);
+    transition: all 0.3s ease;
+  }
+  
+  &.active span {
+    transform: scale(0);
+
+  }
+
+
+  &::before {
+    top: 0;
+  }
+
+  &::after {
+    bottom: 0;
+  }
+
+  &.active::before {
+    top: 50%;
+    transform: rotate(-45deg) translate(0, -50%);
+  }
+
+  &.active::after {
+    bottom: 50%;
+    transform: rotate(45deg) translate(0, 50%);
+  }
+
+}
+
